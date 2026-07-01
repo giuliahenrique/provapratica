@@ -25,19 +25,6 @@ Content-Type: application/json
 ###
 DELETE http://localhost:3000/equipe/4
 
-
-###
-POST http://localhost:3000/usuario
-Content-Type: application/json
-
-{
-    "nome": "Mago_dos_botons",
-    "email": "Mago_dos_botonsa@gmail.com",
-    "senha": "batata_e_aipin",
-    "cargo": "mentor",
-    "equipe_id": 3
-}
-
 ###
 POST http://localhost:3000/tarefa
 Content-Type: application/json
@@ -47,6 +34,20 @@ Content-Type: application/json
     "descricao": "Finalizar a estrutura mecânica para testes",
     "status": "a_fazer",
     "prioridade": "alta",
+    "equipe_id": 3
+}
+
+
+###
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nome": "Mago_dos_botons",
+    "email": "Mago_dos_botonsa@gmail.com",
+    "senha": "batata_e_aipin",
+    "setor": "gestao",
+    "cargo": "mentor",
     "equipe_id": 3
 }
 
