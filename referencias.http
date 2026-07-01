@@ -1,0 +1,52 @@
+###
+GET http://localhost:3000/equipe
+
+
+###
+POST http://localhost:3000/equipe
+Content-Type: application/json
+
+{
+    "numero_ftc": "435345345",
+    "nome": "Inimigos Droids",
+    "descricao": "Equipe FTC focada em projetos sociais"
+}
+
+###
+PUT http://localhost:3000/equipe/4
+Content-Type: application/json
+
+{
+    "numero_ftc": "17792",
+    "nome": "Amigos Droids",
+    "descricao": "Equipe FTC focada em projetos sociais"
+}
+
+###
+DELETE http://localhost:3000/equipe/4
+
+
+###
+POST http://localhost:3000/usuario
+Content-Type: application/json
+
+{
+    "nome": "Mago_dos_botons",
+    "email": "Mago_dos_botonsa@gmail.com",
+    "senha": "batata_e_aipin",
+    "cargo": "mentor",
+    "equipe_id": 3
+}
+
+###
+POST http://localhost:3000/tarefa
+Content-Type: application/json
+
+{
+    "titulo": "Montar chassi do robô",
+    "descricao": "Finalizar a estrutura mecânica para testes",
+    "status": "a_fazer",
+    "prioridade": "alta",
+    "equipe_id": 3
+}
+
